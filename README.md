@@ -5,6 +5,5 @@ Play it in the browser: **https://spacestation11.github.io/Project-Atlas-Earthsi
 This repository only holds the exported web build of the Godot version of Project Atlas: Earthside, so it can be tested on phones and computers. It is a test build, not a release.
 
 - Current build: g7 (version 0.7.0)
-- The browser version of the original HTML game: https://spacestation11.github.io/Project-Atlas-Earthside/
 
 Copyright (c) 2026 Sam (GitHub: Spacestation11). All rights reserved. No licence is granted to copy, modify or redistribute these files.
